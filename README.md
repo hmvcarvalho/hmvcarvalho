@@ -1,5 +1,13 @@
 # 🎯 Helena Carvalho
 
+Hi! 👋
+
+I'm a Data Analytics enthusiast with a background in Finance and Operations.
+
+Building my skills in Python, SQL, data cleaning, exploratory data analysis and A/B testing.
+
+Always learning, exploring and building! 📊
+
 ## Skills & Features
 
 <img 
@@ -49,3 +57,4 @@
 
 <br/>
 <br/>
+
