@@ -4,7 +4,7 @@ Hi! 👋
 
 I'm a Data Analytics enthusiast with a background in Finance and Operations.
 
-Recently completed the TripleTen Data Analytics Bootcamp, developing practical skills in Python, SQL, data cleaning and exploratory data analysis. Looking to apply these skills as a Junior Data Analyst, turning data into actionable insights to support business decisions.
+Recently completed the TripleTen Data Analytics Bootcamp, developing practical skills in Python, SQL, data cleaning and exploratory data analysis.
 
 Always learning, exploring and building! 📊
 
